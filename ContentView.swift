@@ -1,24 +1,14 @@
-//
-//  ContentView.swift
-//  GraceConnectDaily
-//
-//  Created by Amalia on 2026-07-20.
-//
-
 import SwiftUI
+import SwiftData
 
 struct ContentView: View {
+
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
-        }
-        .padding()
+        MainTabView()
     }
 }
 
 #Preview {
     ContentView()
+        .modelContainer(PersistenceController.preview.container)
 }

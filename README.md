@@ -1,100 +1,131 @@
 # GraceConnect Daily
 
-GraceConnect Daily is an iOS mobile application designed to help users build consistent spiritual habits through daily Bible verses, Christian devotionals, prayer journaling, favorites, and personalized settings.
+GraceConnect Daily is a Christian devotional iOS application developed using **SwiftUI**, **SwiftData**, and the **MVVM architecture**. The app helps users strengthen their daily walk with God by organizing prayer requests, reading daily devotions, tracking spiritual growth, and saving favorite devotional content.
 
-This project is being developed as the Mobile Capstone for the triOS College Mobile and Web Development program.
+---
 
-## Problem
+## Features
 
-People often manage devotional reading, Bible reflections, prayer requests, and spiritual notes in different books, applications, and websites. GraceConnect Daily brings these tools together in one organized and accessible mobile application.
+### Home Dashboard
+- Personalized greeting
+- Prayer progress overview
+- Today's devotion
+- Daily reflection
+- Spiritual activity statistics
 
-## Project Goal
+### Prayer Journal
+- Create prayer requests
+- Mark prayers as answered
+- Track important prayers
+- View prayer progress
+- Persistent storage using SwiftData
 
-The goal is to create a functional and polished iOS prototype that helps users:
+### Daily Devotions
+- Browse devotion library
+- Search devotions
+- Filter by category
+- Read full devotional content
+- Mark devotions as favorites
+- Mark devotions as completed
 
-* Read Scripture and devotional content.
-* Record and manage personal prayer requests.
-* Save meaningful devotionals.
-* Build a consistent daily spiritual routine.
-* Access all faith-related tools from one mobile application.
+### Settings
+- User profile
+- Reminder preferences
+- Appearance preferences
+- Application information
+- Inspirational scripture
 
-## Planned Features
+---
 
-* Animated launch screen
-* Custom GraceConnect Daily logo
-* Verse of the Day
-* Devotional categories
-* Search and filtering
-* Devotional detail screens
-* Favorite devotionals
-* Prayer request creation
-* Prayer editing and deletion
-* Answered-prayer tracking
-* Persistent local storage
-* Appearance and accessibility settings
-* Loading, empty, success, and error states
-* About screen
-* VoiceOver accessibility support
+## Technologies
 
-## Technology
+- Swift 6
+- SwiftUI
+- SwiftData
+- MVVM Architecture
+- NavigationStack
+- TabView
+- SwiftUI Components
+- @Query
+- @Model
+- @AppStorage
 
-* Swift
-* SwiftUI
-* Xcode
-* SwiftData or another Apple persistence framework
-* MVVM architecture
-* Git
-* GitHub
-* GitHub Projects
+---
 
-## Planned Project Structure
+## Project Structure
 
-```text
+```
 GraceConnectDaily
+│
 ├── Models
-├── ViewModels
-├── Views
-│   └── Components
-├── Services
 ├── Persistence
-├── Utilities
 ├── Resources
-├── Assets.xcassets
-├── README.md
-└── AIReflection.md
+├── Services
+├── Utilities
+├── ViewModels
+└── Views
+    ├── Components
+    ├── Home
+    ├── Prayer
+    ├── Devotions
+    ├── Favorites
+    └── Settings
 ```
 
-## Development Process
+---
 
-Development tasks are organized using GitHub Projects. The project will be completed incrementally using feature branches, regular commits, testing, debugging, code reviews, and documentation.
+## Architecture
 
-## Capstone Evaluation Areas
+The application follows the **Model–View–ViewModel (MVVM)** architecture.
 
-The application is being developed to demonstrate:
+- **Models** store application data.
+- **Views** display the user interface.
+- **ViewModels** manage business logic.
+- **SwiftData** provides persistent local storage.
 
-* Functionality and user experience
-* Organized project structure
-* Good programming practices
-* Code commenting and version control
-* Growth in mobile-development skills
-* Problem solving and debugging
+---
 
-## Future Possibilities
+## Persistent Data
 
-Possible future versions may include:
+The application stores:
 
-* Cloud synchronization
-* User accounts
-* Push notifications
-* Bible API integration
-* Daily reading plans
-* Prayer sharing
-* Church event integration
-* Android support
+- Prayer Requests
+- Favorite Devotions
+- Completed Devotions
+- User Preferences
 
-## Developer
+using **SwiftData**.
 
-Gisela Burgos
-Mobile and Web Development Student
+---
+
+## Accessibility
+
+The application includes:
+
+- SF Symbols
+- Dynamic layouts
+- Accessibility labels
+- High contrast interface
+- Large readable typography
+
+---
+
+## Future Improvements
+
+- Daily notification reminders
+- Bible API integration
+- Cloud synchronization
+- Prayer streak tracking
+- Dark mode customization
+
+---
+
+## Author
+
+**Amalia Bonilla**
+
+Mobile & Web Development Using AI
+
 triOS College
 
+2026
